@@ -1,0 +1,3 @@
+@Override is an annotation
+which is created using an interface like this: public @interface Override {
+                                               }

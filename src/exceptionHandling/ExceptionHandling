@@ -1,0 +1,24 @@
+difference b/w error and exceptions?
+
+so, errors occurs due to lack of resources
+such as stack overflow
+they cannot be resolved by writing code
+
+whereas, exceptions prevets the normal flow of the program
+such as dividing something by zero, it's an arithmatic exception
+null pointer exception (null.something ==> error)
+we can recover form these and program can handel it
+
+in java there is a class called "Throwable" which handles all the exceptions and the errors
+
+                                    Object
+                                       |
+                                   Throwable
+                                       |
+                             |                       |
+                          Exceptions              Errors
+                          |         |
+                       Checked   Unchecked
+
+checked : exceptions that can be detected at compile time
+unchecked : exceptions that cannot be caught during compile time
